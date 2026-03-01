@@ -1,0 +1,14 @@
+{
+  "agent": "random",
+  "task": "walker-walk",
+  "num_episodes": 10,
+  "return_mean": 12.214635558872576,
+  "return_std": 0.886983214875347,
+  "length_mean": 200.0,
+  "planner_stats": {
+    "total_plans": 400,
+    "total_simulations": 4000,
+    "total_planning_time": 2.814241886138916,
+    "avg_planning_time": 0.00703560471534729
+  }
+}

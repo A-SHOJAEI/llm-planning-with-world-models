@@ -1,0 +1,21 @@
+{
+  "agent": "claude",
+  "task": "walker-walk",
+  "num_episodes": 5,
+  "return_mean": 4.287224275751435,
+  "return_std": 0.45110236004456905,
+  "length_mean": 50.0,
+  "planner_stats": {
+    "total_plans": 50,
+    "total_simulations": 500,
+    "total_planning_time": 2400.3531579971313,
+    "avg_planning_time": 48.007063159942625
+  },
+  "claude_usage": {
+    "backend": "cli",
+    "total_calls": 100,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "estimated_cost_usd": 0.0
+  }
+}
